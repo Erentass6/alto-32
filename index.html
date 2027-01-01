@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071123">
+<title>Alto 32 • Los Angeles’ta mavi saat</title>
+<meta name="description" content="Bir gökdelenin temelinden 32. kattaki daireye uzanan 70 saniyelik etkileşimli mimari görselleştirme. Kaydırarak turu yönet.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alto 32 • Los Angeles’ta mavi saat">
+<meta property="og:description" content="32 katı tek kamera hareketiyle çık. Kaydırarak salonu, mutfağı, yatak odasını ve banyoyu gez.">
+<meta property="og:image" content="https://erentass6.github.io/alto-32/cover.jpg">
+<meta property="og:url" content="https://erentass6.github.io/alto-32/">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div class="stage"><video muted playsinline preload="auto" poster="start.jpg" aria-label="Los Angeles silüeti önünde bir kulenin inşaatı ve üst katındaki dairenin üç boyutlu turu"></video></div>
+<div class="shade"></div>
+<header>
+<a class="brand" href="#baslangic" aria-label="Alto 32, başlangıca dön"><img src="mark.svg" alt="">ALTO<span>32</span></a>
+<div class="actions">
+<button id="suite">Daireye git <span>↗</span></button>
+<button id="menu" aria-label="Bölümleri aç" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M2 7h20M2 12h20M2 17h20"/></svg><span>Bölümler</span></button>
+</div>
+</header>
+<article>
+<p class="overline"><span id="num">01</span><span class="line"></span><span id="kind">İnşaat</span></p>
+<h1>Temel</h1>
+<p class="location">Los Angeles <span> / </span> Mavi saat</p>
+</article>
+<nav aria-label="Sahne seç"></nav>
+<div class="tools">
+<button id="quality" aria-label="4K görüntüyü aç veya kapat" aria-pressed="false" title="4K görüntüyü aç veya kapat">HD</button>
+<button class="round" id="zoom" title="Yakından incele" aria-label="Yakından incele"><svg viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="7.9"/><path d="M16.8 16.8 22 22M7.1 10.7h7.2M10.7 7.1v7.2"/></svg></button>
+<button class="round" id="full" title="Tam ekran" aria-label="Tam ekran"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+</div>
+<button id="exit" hidden>× &nbsp; Yakınlaştırmayı kapat</button>
+<footer>
+<div class="track"><div id="loaded"></div><div id="progress"></div>
+<input type="range" min="0" max="16800" value="0" aria-label="Turda ilerle"></div>
+<div class="row">
+<button id="play"><span id="symbol">▶</span><span id="label">Oynat</span></button>
+<time>00:00 &nbsp;/&nbsp; 01:10</time>
+<p class="help">Kaydır veya basılı tut</p>
+<span id="note">Temsilî 3B tasarım</span>
+</div>
+</footer>
+<div id="status" role="status" hidden>Video yükleniyor…</div>
+<dialog aria-labelledby="chapters">
+<div class="heading"><h2 id="chapters">Bölümler</h2><button id="dismiss" aria-label="Kapat">×</button></div>
+<div id="list"></div>
+<div class="credits"><span>Alto 32 kurgusal bir projedir.</span><a href="https://github.com/Erentass6/alto-32" target="_blank" rel="noopener">GitHub ↗</a></div>
+</dialog>
+</main>
+<script src="hls.min.js"></script>
+<script src="tour.js"></script>
+</body></html>
